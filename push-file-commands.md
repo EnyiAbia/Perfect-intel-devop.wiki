@@ -32,5 +32,13 @@ $ git commit -m "cleanup activity"
 Admin@DESKTOP-CTCU8DQ MINGW64 ~/gitpractice/workplace/ui-java-app-demo (viewer)
 $ git push --set-upstream origin viewer  : this will push the created repository(viewer) from local to remote.
 
+ # Note: git checkout -b viewer : this -b is used when you want to create a new branch and move inside it also)
+
+after merge then you pull
+thus
+git checkout main ( this is to go back to that default/main branch where the code is so that you can pull)
+
+
+
 
 
