@@ -1,0 +1,15 @@
+*** TO DEL Branch:  $ git branch -D sup  (here branch name is sup)
+
+*** Cherry-pick
+git cherry-pick e81f707
+the way here is to create files in "netflix branch" run git log --oneline | HEAD -10 ( to see the commits with their respective id's then copy the id of the file you wish to pick into the branch you are effecting the change on say"main")
+
+*** TO takeout a file from staging area after commiting back to local area
+git rm --cached boa.txt(boa.txt is the file name)
+
+*** git merge 
+git merge netflix
+(after creating files on netflix branch and you wish to merge it to main: after all creation on netflix branch then switch back to main and type 
+"git merge netflix"
+
+
