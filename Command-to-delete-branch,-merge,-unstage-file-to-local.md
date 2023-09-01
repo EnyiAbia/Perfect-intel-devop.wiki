@@ -14,4 +14,13 @@ git merge netflix
 (after creating files on netflix branch and you wish to merge it to main: after all creation on netflix branch then switch back to main and type 
 "git merge netflix"
 
+*** git diff  : this is used to show changes done between 2 commits
+
+clew: you will have to expose all commits using
+git log --oneline | HEAD -5
+
+it exposes all the commits then you do
+
+git diff "serial" "serial"
+
 
