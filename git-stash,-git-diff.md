@@ -15,3 +15,13 @@ when you come back you type git stash list( to see the files fozened)
 to get the frozen works
 
 ***git stash apply ( this command will bring up the frozen changes) this is same as "git unstash" to bring up the changes to editor
+
+
+*** git diff  : this is used to show changes done between 2 commits
+
+clew: you will have to expose all commits using
+git log --oneline | HEAD -5
+
+it exposes all the commits then you do
+
+git diff "serial" "serial"
