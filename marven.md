@@ -39,26 +39,38 @@ Note: get to ubuntu to start a machine and get to root ubuntu user
 after installing maven we have to clone into that maven repository which is : https://github.com/DeekshithSN/Maven_Examples.git
 note its a public repository that we do not need authentication. this repo was provided by Prof
 
-on cloning we do ls to see the folder 'Maven_examples"
+on cloning we do ls to see the folder 'Maven_examples"  this is the project
 root@ip-172-31-35-146:/home/ubuntu# ls
 Maven_Examples  ginger  myprac  techview  ui-java-app-demo  workflow
+
 root@ip-172-31-35-146:/home/ubuntu# cd Maven_Examples
 root@ip-172-31-35-146:/home/ubuntu/Maven_Examples# ls
 Ant_example  dependency_managment  sample_java
-root@ip-172-31-35-146:/home/ubuntu/Maven_Examples#
+root@ip-172-31-35-146:/home/ubuntu/Maven_Examples#  ( we are interested in the project sample_java)
 here we are working on sample_java so we cd to "sample-java'
 
 we  moved on thus
 root@ip-172-31-35-146:/home/ubuntu/Maven_Examples# cd sample_java
+
 root@ip-172-31-35-146:/home/ubuntu/Maven_Examples/sample_java# ls
-pom.xml  pom_eff.xml  src  target
+pom.xml  pom_eff.xml  src  target  (we will go into target)
 root@ip-172-31-35-146:/home/ubuntu/Maven_Examples/sample_java#
 
 sample_java is one of the project one of the developers have worked on. note this
 
-we must have the pom.xml
-
+we must have the pom.xml and others written their for this maven to funtion or build our codes>
 developer has to follow the sequence to provide for (Maven_Examples/ sample-java/src/main/java)
 source
 main
 java
+
+Note : on cloning the repository into maven gitbash
+i will be on sample_java  ls
+  you will get 
+pom.xml pom_eff.xml src target
+on sample_java : mvn install 
+folders target, site  e.t.c will be installed
+  (this will install additional files) addition-1.0.jar classes generated-sources maven-archiver maven-status site)
+
+here this additional is what we provide application server to run this application
+what is 
