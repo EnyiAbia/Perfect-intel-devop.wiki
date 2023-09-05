@@ -24,3 +24,5 @@ the artifactid will be the unit job functionality you want to carry out
 version is assigned by you according to the steps taken . like version 1.0, 2.0
 
 ** Maven uses Convention over configuration(difference between maven and ANT)
+
+maven has so many dependencies and plug ins available.
