@@ -22,3 +22,5 @@ version  :GAV
 the group id will be the project we are embarking on
 the artifactid will be the unit job functionality you want to carry out
 version is assigned by you according to the steps taken . like version 1.0, 2.0
+
+** Maven uses Convention over configuration(difference between maven and ANT)
