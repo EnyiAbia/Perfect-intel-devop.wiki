@@ -1,4 +1,6 @@
-what is Maven: this is a build, reporting tool used in java based projects and can also be used to manage projects in other programming languages like c# abd Ruby
+what is Maven: this is a build, reporting tool used in java based projects and can also be used to manage projects in other programming languages like c# abd Ruby: it is a software, project management and reporting tool. it is a build tool for java applications.(for java only) which developers can use for developing applications
+
+Def: Maven is - at its heart - a plugin execution framework; most work is done by plugins. However, with extensions it is possible to hook into Maven, e.g. to manipulate the lifecycle.
 
   For Java we will use Maven to build / maven is used for java based projects
 
