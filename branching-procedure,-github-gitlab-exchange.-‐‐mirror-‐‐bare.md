@@ -22,7 +22,7 @@ Note : to ist practice moving repo from github to gitlab : the vscode gitbash is
 2. now change file to the folder name/repo name you created that you are pushing
 
 3. then you do ls to see all the files in the repo you cloned. hooks e.t.c
-4. now mirrow "git push --morrow "url of the project name you created on blank space in gitlab" this will write all the scripts
+4. now mirrow "git push --mirrow "url of the project name you created on blank space in gitlab" this will write all the scripts
 
 Enyi will practie
 1. importing into my gitlab
