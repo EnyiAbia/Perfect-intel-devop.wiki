@@ -32,3 +32,12 @@ Group, Artifact, Version.  here group Calcualtor, Artifact Addition, Version: 1.
 
 
 when mvn clean install is executed it copies whatever is in the sample java file to root/.m2/repository(maven local repository)
+
+[INFO] Installing /home/ubuntu/Maven_Examples/sample_java/pom.xml to /root/.m2/repository/calculator/addition/1.0/addition-1.0.pom
+
+you see the sequence
+GAV above.
+
+Groupid: or main : calculator
+Actifedid: Addition
+Version id: addition -1.0.pom
