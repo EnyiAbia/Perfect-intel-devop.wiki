@@ -1,9 +1,18 @@
 Now maven has lifecycles
+1. clean
+2.default
+3.site
 
-validate
-compile
-test
-package
+** Clean removes all already stored in target folder
+
+*** default has the following phases
+
+1.validate (this checks to see that all parameters are available)
+2.compile  (compiles source code and creates dot class files. this dot class files are intermediary files for output)
+3.test ( this shows all stages from validate-default compile- default test)
+4.package  ( it uses the .class files to produce the jar output files)  mvn clean package is done to generate a new jar file
+
+***  mvn clean install  ( installs from A to Z and moving the output code into a repository for execution with production of .m2 )
 
 now to remove any file here we use: rm -rf "pom_exlfff"
 
