@@ -36,7 +36,7 @@ Note: get to ubuntu to start a machine and get to root ubuntu user
 
 3.mvn -version ( this will show you the version you got installed) to verify maven version
 
-after installing maven we have to clone into that maven repository which is : https://github.com/DeekshithSN/Maven_Examples.git
+after installing maven we have to clone into that maven repository which is : git clone https://github.com/DeekshithSN/Maven_Examples.git
 note its a public repository that we do not need authentication. this repo was provided by Prof
 
 on cloning we do ls to see the folder 'Maven_examples"  this is the project
