@@ -1,0 +1,26 @@
+cloud : this is on demand delivery of IT resources over the internet with pay as go pricing.
+  the provider has the site and the physical infrastructure. you will rather get all the services required as on demand services from the provider
+ over the internet
+1.agility
+2.elasticity
+3.pay as you go/cost savings
+4.less latency
+5. deploy globally
+
+types of services 
+iaas e.g java . you will setup/install the machine, install the software nd bring up the application
+paas : this has already been setup 
+saas: like email that has been built with its resources you just have an account nd operate
+
+EC2: Elastic compute cloud
+its iaas type: this here you are not investing physically. service by which we can create compute resources. we can attach security, security groups, emi functions.
+AMD ID
+Amazon machine image id
+
+ouybound: to where i can send 
+inbound: to where i can recieve request
+
+Note: the EC 2 creation has steps for achieving the machine and all required installed into the EC2 e.g nginx, git, docker and you want to create version of it here we create AMI(amazon image instance)
+  go to the action create image duplicate and name it. after it has loaded and working you willnow proceed creating an instance that you will slect my AMI and other steps of instance creation checked accoringly noting number of instances required
+study or readup EC 2 imstances types 
+
