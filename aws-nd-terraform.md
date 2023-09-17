@@ -24,6 +24,31 @@ Note: the EC 2( Elastic compute cloud) iaas type:
  creation has steps for achieving the machine and all required installed into the EC2 e.g nginx, git, docker and you want to create version of it here we create AMI(amazon image instance)
   go to the action create image duplicate and name it. after it has loaded and working you will now proceed creating an instance that you will select my AMI and other steps of instance creation checked accordingly noting number of instances required
 study or read up EC 2 instances types 
+
+2nd friday duplicating ec2 using AMI
+https://aws.amazon.com/ec2/instance-types/
+
+on sudo su
+
+apt-get update
+apt-get install nginx
+
+systemctl status nginx(this will show nginx running)
+
+install also git
+
+apt-get install git
+
+now we want to bring up another machine with same configurations
+
+to duplicate
+
+check the instance then go to Action then go to  image and template - create image.
+when its available.  copt the url nd clone in git.
+tap git to see that git is running
+systemctl status nginx 
+
+to see that nginx is actively running also
    
    
 
