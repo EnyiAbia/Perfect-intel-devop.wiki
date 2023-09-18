@@ -37,3 +37,10 @@ note: when we want to create a user that we can access thru command line. it has
 IMP:  Interview question: we have 50 users and we want to assign policies to them 
 
 here we create user group assign policies to the group and now add any user to this group which will share same policy;
+
+(S3:Amazon simple storage service: this is an object storage service that offers industry with leading scalability, performance, data availability and security.
+  it could be accessed anywhere as it is used to store and retrieve any amount of data. 
+
+object storage service that offers industries with leading scalability, 
+performance, data availbility and security it is used to store and retrieve any or large amount of data
+ and can be accesed from anywhere)
