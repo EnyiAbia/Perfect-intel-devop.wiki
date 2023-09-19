@@ -44,11 +44,21 @@ now we want to bring up another machine with same configurations
 to duplicate
 
 check the instance then go to Action then go to  image and template - create image.
-when its available.  copt the url nd clone in git.
+when its available.  copy the url nd clone in git.
 tap git to see that git is running
+
+NOTE ; AWS user can be created to access aws resources thru ui or  thru command line
+
+To acces a user thru command line( use thru command line) create a user (from iam go to user then create user)
+
+enter into the user then get to security credential then scroll down to create  Access key then it will ask what it is to be used for. here select "command line interface".confirm it then next
+
+
 systemctl status nginx 
 
 to see that nginx is actively running also
+
+****how can you assign policies to say 50users" : create group, assign policies to it then assign any user into that group.
    
    
 
