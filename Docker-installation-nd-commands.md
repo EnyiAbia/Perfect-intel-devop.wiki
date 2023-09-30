@@ -15,5 +15,10 @@ clew: docker in installed in a created VM (EC2) and can also be installed in our
 apt-get update
 type "docker" this will bring up the command to install docker.
 upon installation succesfully done we start doing docker commands.
+****docker ps :to view active running docker
+*** docker ps -i : to view all docker both running and inactive
+****docker ps -l : to view the latest docker created
+*****docker start 1c08a7a0d0e4   
+*****
 
  
