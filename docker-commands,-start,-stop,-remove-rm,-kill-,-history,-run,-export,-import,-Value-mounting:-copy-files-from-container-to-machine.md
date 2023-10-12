@@ -18,7 +18,17 @@ upon installation succesfully done we start doing docker commands.
 
 Docker Commands contd
 
-**docker run -d -p 80:80 nginx: here if no nginx image already exists system pulls immediately
+**docker run -d -p 80:80 nginx: (this function creates container with image nginx establishing at port 80:80)here if no nginx image already exists system pulls immediately
+( 
+root@ip-172-31-34-146:/home/ubuntu# docker commit 939fbbfcf907
+sha256:d1aa8788f8938fc3df10845b9de104032bc57f547f26640fb55e6f1d5ca80613
+root@ip-172-31-34-146:/home/ubuntu# docker images
+REPOSITORY   TAG       IMAGE ID       CREATED         SIZE
+<none>       <none>    d1aa8788f893   8 seconds ago   187MB)
+
+
+
+
 *****Docker Commit:  TO mirrow a container with all changes done already
    docker ps 
 docker commit "contserial" : creates an image with unknown name.
@@ -83,7 +93,7 @@ now images are created(new)
 
 **docker images
 Note: you can tag this image thus
-docker tag "imageserial" nginx-special
+IMAGE TAG****  docker tag "imageserial" nginx-special (root@ip-172-31-34-146:/home/ubuntu# docker tag d1aa8788f893 nginx-custom)
 
 here the image name will be nginx-special
 
@@ -93,6 +103,7 @@ here the image name will be nginx-special
 this will create a container.
 
 this container will have same files with host
+(Docker Commit is like mirrowing a container  by using commit to raise another un-named image and hence re-naming an image by tagging it and use the new image to spin up container from the image nginx-custom)
 
 history:  docker history nginx-special
 
