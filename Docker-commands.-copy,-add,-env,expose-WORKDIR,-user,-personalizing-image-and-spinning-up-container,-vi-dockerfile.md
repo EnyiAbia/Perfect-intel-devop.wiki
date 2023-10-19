@@ -1,7 +1,7 @@
 To Create personalized image: DOCKER file creation from ubuntu
 
 
-create docker image : buld command
+create docker image : build command
 "docker build -t run . " here image name is run
 
 review Docker 4: dockerfile- build image-create container
@@ -26,7 +26,7 @@ RUN apt-get update -y
 RUN apt-get install git -y
 save: ctr:wq
 
-on saving it next is to build: here i am chosing image name as "run"
+on saving it next is to build: here i am choosing image name as "run"
 
 root@ip-172-31-36-28:/home/ubuntu/dockerfile# docker build -t run .
 
