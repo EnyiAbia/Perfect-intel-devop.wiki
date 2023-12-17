@@ -36,7 +36,7 @@ docker images: lists the image with no name
 ****docker tag "image serial"nginx-custom
 docker images: to see the renamed image nginx-custom
 
-now create container
+***  Now create container
 docker run -d "nginx-custom"
  this gives us the new container with all contents in it
 
@@ -86,9 +86,9 @@ DOCKER.TAR(  to create a similar container from an existing one.
 here 
 
 **docker export "contid" > docker.tar
+docker export "contid" > docker.tar
 
-2nd: **docker import docker.tar
-
+2nd: **-----
 now images are created(new)
 
 **docker images
@@ -113,15 +113,15 @@ history:  docker history nginx-special
 
 the inspect function gives us insight of the containers/images
 
-stop: used in stopping container . graceful stop
+***docker stop: used in stopping container . graceful stop
 
-docker kill contid: used as stop also but forcefull stop
+***docker kill contid: used as stop also but forcefull stop
 
-docker rm containid
+***docker rm containid
 
-docker stop contid
+***docker stop contid
 
-docker start "contid"
+***docker start "contid"
 
 you have to stop running container b4 removing it.
 
